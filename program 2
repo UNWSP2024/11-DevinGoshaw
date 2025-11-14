@@ -1,0 +1,33 @@
+#Programmer: Devin Goshaw 
+#Date: 11/12/25
+#program 2 
+
+
+
+
+import tkinter
+
+def show_info():
+    info_label.config(text="Devin Goshaw 10347 99th place N Maple Grove, Mn 55369")
+
+def quit_program():
+    window.destroy()
+
+
+window = tkinter.Tk()
+window.title("Adress GUI")
+window.geometry("300x200")
+
+
+info_label = tkinter.Label(window, text="", font=("Arial", 12))
+info_label.pack(pady=20)
+
+show_button = tkinter.Button(window, text="Show Info", command=show_info)
+show_button.pack(pady=5)
+
+quit_button = tkinter.Button(window, text="Quit", command=quit_program)
+quit_button.pack(pady=5)
+
+
+window.mainloop()
+

@@ -1,0 +1,13 @@
+import tkinter 
+
+
+window = tkinter.Tk()
+window.title("program 1")
+window.geometry("200x200")  
+
+
+label = tkinter.Label(window, text="The only thing we have to fear is fear itself. -Franklin D. Roosevelt", font=("Arial", 16))
+label.pack(pady=50)  
+
+
+window.mainloop()
